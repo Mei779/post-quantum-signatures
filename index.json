@@ -15,6 +15,23 @@
       "title": "Formal WOTS+ antichain soundness, universal minimum two-time exposure = 2, and total-compromise bounds across all radices",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "600",
+        "problem": "post-quantum-signatures",
+        "returned_points": "60",
+        "total_award_budgets": "73200",
+        "total_awarded": "72000",
+        "total_impact_points": "2411",
+        "total_initial_points": "69589",
+        "total_note_points": "17400",
+        "total_reserved_points": "1200",
+        "total_returned_points": "7549",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-326-6118d0a7be51-73f255b3ce6f.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47866756742",
-      "updatedAt": "2026-12-07T19:01:03.657Z",
+      "updatedAt": "2026-12-07T19:01:12.154Z",
       "commentId": 7488674431,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-319-a3aa7868f663-1ccf62cffc20",
