@@ -15,20 +15,40 @@
       "title": "Sharp finite WOTS+C counter budgets for the credited byte-floor profiles and a split-height witness",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2700",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2700",
+        "problem": "post-quantum-signatures",
+        "returned_points": "480",
+        "total_award_budgets": "72600",
+        "total_awarded": "71400",
+        "total_impact_points": "2411",
+        "total_initial_points": "68989",
+        "total_note_points": "17100",
+        "total_reserved_points": "1200",
+        "total_returned_points": "7489",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-155-0ddc2e1d4969-332bd599a279",
+        "status": "not-requested"
+      },
       "dependencies": [
         "pr-137-a1c3693ba538-428dd77b8b9a"
       ],
       "report": "reports/pr-155-0ddc2e1d4969-332bd599a279.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47861064442",
-      "updatedAt": "2026-12-07T18:03:23.950Z",
+      "updatedAt": "2026-12-07T18:03:31.142Z",
       "commentId": 7445734154,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-199-63800a1a9cfb-3b8c272846e5",
