@@ -15,6 +15,23 @@
       "title": "Bound leanXMSS signing scratch by computing the authentication siblings separately",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1500",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1500",
+        "problem": "post-quantum-signatures",
+        "returned_points": "240",
+        "total_award_budgets": "76200",
+        "total_awarded": "75000",
+        "total_impact_points": "2444",
+        "total_initial_points": "72556",
+        "total_note_points": "17700",
+        "total_reserved_points": "1200",
+        "total_returned_points": "8056",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-338-a7c4c38cb144-7593ca0ff36b.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47905705197",
-      "updatedAt": "2026-12-07T21:58:19.342Z",
+      "updatedAt": "2026-12-07T21:58:27.017Z",
       "commentId": 7494302439,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-300-72c09feeb4e7-47f4f68e1c82",
