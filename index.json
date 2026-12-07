@@ -20,13 +20,29 @@
       "impactReserve": "100",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-308-660ce562878e-443e770b4d5f",
+        "status": "provisional",
+        "budget": 100,
+        "band_points": 33,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-97-60c847219388-0d8d1ce6286c",
+            "points": "33",
+            "reason": "The downstream proofs substantively unfold the earlier genSwapPairs definition in the swap-count identity and upper bounds, and genExposed in the adjacent-exposure bijection and zero-overlap exposure argument, on the earlier constant-sum word space. This is useful shared mathematical infrastructure, not merely an import. However, these elementary definitions are readily replaceable, and the earlier 827 theorem is only re-exported as a separate conjunct rather than used to derive the new extremal laws. That duplicated conjunct and the unproved earlier goals receive no additional credit."
+          }
+        ],
+        "reason": "Award one band, paying 33 points from the existing 100-point downstream reserve. The evidence supports modest infrastructure impact, not substantive theorem-level dependence warranting band2 or unusually strong impact warranting band3. Treat the reused definitions as one infrastructure contribution rather than splitting them into multiple awards; no circular attribution is needed. The remaining 67 reserve points return to the downstream contributor, the existing 400-point upfront payout remains unchanged, and no additional points or recursive propagation occur."
+      },
       "dependencies": [
         "pr-97-60c847219388-0d8d1ce6286c"
       ],
       "report": "reports/pr-308-660ce562878e-443e770b4d5f.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47881056438",
-      "updatedAt": "2026-12-07T20:18:50.638Z",
+      "updatedAt": "2026-12-07T20:18:56.724Z",
       "commentId": 7490649856,
       "needsResume": true
     },
