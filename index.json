@@ -15,6 +15,23 @@
       "title": "The boundary-case shared-vector leak has exactly one point per shared positive digit",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2300",
+        "problem": "post-quantum-signatures",
+        "returned_points": "400",
+        "total_award_budgets": "71100",
+        "total_awarded": "69960",
+        "total_impact_points": "2411",
+        "total_initial_points": "67549",
+        "total_note_points": "16200",
+        "total_reserved_points": "1140",
+        "total_returned_points": "7429",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-290-295df50094bd-efc7d68b74f5.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47848546048",
-      "updatedAt": "2026-12-07T16:03:02.878Z",
+      "updatedAt": "2026-12-07T16:03:09.906Z",
       "commentId": 7486063018,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-199-63800a1a9cfb-3b8c272846e5",
