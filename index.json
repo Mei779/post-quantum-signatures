@@ -15,6 +15,23 @@
       "title": "Least 99% and 99.9% signing budgets for all seven #237 profiles and P5’s 50,000-hash miss probability, kernel-checked",
       "status": "credited",
       "points": "500",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "4800",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4800",
+        "problem": "post-quantum-signatures",
+        "returned_points": "960",
+        "total_award_budgets": "73700",
+        "total_awarded": "72500",
+        "total_impact_points": "2411",
+        "total_initial_points": "70089",
+        "total_note_points": "17400",
+        "total_reserved_points": "1200",
+        "total_returned_points": "7649",
+        "transferable": false
+      },
       "awardBudget": "500",
       "initialPaid": "400",
       "impactReserve": "100",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-327-da515e9498fb-ec00ac06578f.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47870190274",
-      "updatedAt": "2026-12-07T19:19:59.585Z",
+      "updatedAt": "2026-12-07T19:20:05.636Z",
       "commentId": 7489153594,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-267-15f1108d97d1-bbff993df4d1",
