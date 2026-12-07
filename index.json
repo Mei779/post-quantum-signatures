@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Sharp one-swap maximum, adjacent exposure maximum, and two-signature total-compromise threshold on constant-sum WOTS+C layers",
       "status": "credited",
-      "points": "400",
+      "points": "467",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "400",
@@ -35,15 +35,15 @@
       "awardBudget": "500",
       "initialPaid": "400",
       "impactReserve": "100",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "67",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-308-660ce562878e-443e770b4d5f",
-        "status": "provisional",
+        "status": "settled",
         "budget": 100,
         "band_points": 33,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "33",
+        "returned_points": "67",
         "allocations": [
           {
             "band": 1,
@@ -59,7 +59,7 @@
       ],
       "report": "reports/pr-308-660ce562878e-443e770b4d5f.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47891421178",
-      "updatedAt": "2026-12-07T20:58:12.450Z",
+      "updatedAt": "2026-12-07T20:58:18.713Z",
       "commentId": 7490649856,
       "needsResume": true
     },
