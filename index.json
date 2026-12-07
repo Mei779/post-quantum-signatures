@@ -13,7 +13,7 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "Sharp finite WOTS+C counter budgets for the credited byte-floor profiles and a split-height witness",
-      "status": "provisional",
+      "status": "approved",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-155-0ddc2e1d4969-332bd599a279.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47861064442",
-      "updatedAt": "2026-12-07T18:00:48.862Z",
+      "updatedAt": "2026-12-07T18:00:54.973Z",
       "commentId": 7445734154,
       "needsResume": true
     },
