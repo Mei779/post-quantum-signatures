@@ -15,13 +15,30 @@
       "title": "Exact EIP-7623 calldata-floor kink, marginal 16-byte vs hash substitution, and hypertree-depth byte invariance for SPHINCS-",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "post-quantum-signatures",
+        "returned_points": "0",
+        "total_award_budgets": "71100",
+        "total_awarded": "69960",
+        "total_impact_points": "2411",
+        "total_initial_points": "67549",
+        "total_note_points": "16200",
+        "total_reserved_points": "1140",
+        "total_returned_points": "7429",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-316-d11ff04b8dc7-05e8ce5b12a5.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47851392272",
-      "updatedAt": "2026-12-07T16:12:00.994Z",
+      "updatedAt": "2026-12-07T16:12:08.445Z",
       "commentId": 7484627540,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-302-4b1f91aac7e0-147fd48254db",
