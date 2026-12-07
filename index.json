@@ -15,6 +15,23 @@
       "title": "Strict log-concavity of WOTS+C layer sizes and the unique balanced minimum of expected grinding",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "4300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4300",
+        "problem": "post-quantum-signatures",
+        "returned_points": "860",
+        "total_award_budgets": "71400",
+        "total_awarded": "70260",
+        "total_impact_points": "2411",
+        "total_initial_points": "67849",
+        "total_note_points": "16200",
+        "total_reserved_points": "1140",
+        "total_returned_points": "7489",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-318-86eacfd39bbf-a5b254e5fb9c.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47851734954",
-      "updatedAt": "2026-12-07T16:30:44.508Z",
+      "updatedAt": "2026-12-07T16:30:51.802Z",
       "commentId": 7486507820,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-267-15f1108d97d1-bbff993df4d1",
