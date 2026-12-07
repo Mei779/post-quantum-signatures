@@ -15,6 +15,23 @@
       "title": "Two cached 32-of-96 quorums have a unique optimal 32+64 shape at every overlap, with peak mean at 3 and peak saving at 27",
       "status": "credited",
       "points": "400",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "5200",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "5200",
+        "problem": "post-quantum-signatures",
+        "returned_points": "1040",
+        "total_award_budgets": "75900",
+        "total_awarded": "74700",
+        "total_impact_points": "2444",
+        "total_initial_points": "72256",
+        "total_note_points": "17700",
+        "total_reserved_points": "1200",
+        "total_returned_points": "7996",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-336-120a6c086e22-3286a69e940f.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47905428542",
-      "updatedAt": "2026-12-07T21:40:43.926Z",
+      "updatedAt": "2026-12-07T21:40:51.018Z",
       "commentId": 7494267750,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-302-4b1f91aac7e0-147fd48254db",
