@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Plain k-tree FORS+C with mixed hypertree layers at 2^20 signatures: no parameter set below 154,560 gas, 619 below the uniform floor",
       "status": "credited",
-      "points": "380",
+      "points": "444",
       "walletTotalPoints": {
         "impact_points": "910",
         "initial_points": "6850",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "64",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-350-a26a492ae8a8-5d6666d207e1",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "31",
+        "returned_points": "64",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-350-a26a492ae8a8-5d6666d207e1.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47965068925",
-      "updatedAt": "2026-12-08T02:18:26.245Z",
+      "updatedAt": "2026-12-08T02:18:33.978Z",
       "commentId": 7502111775,
       "needsResume": true
     },
