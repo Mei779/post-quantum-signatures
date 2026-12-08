@@ -15,6 +15,23 @@
       "title": "Plain k-tree FORS+C with mixed hypertree layers: exact byte minima 3,144 at 2^16 queries and 3,272 at 2^20, or 3,288 with at most 449 raw hashes",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "941",
+        "initial_points": "7064",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "8005",
+        "problem": "post-quantum-signatures",
+        "returned_points": "564",
+        "total_award_budgets": "79075",
+        "total_awarded": "78495",
+        "total_impact_points": "2807",
+        "total_initial_points": "75688",
+        "total_note_points": "17700",
+        "total_reserved_points": "580",
+        "total_returned_points": "8888",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-357-47fa9205511e-54cf4cf13f8b.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47967852572",
-      "updatedAt": "2026-12-08T02:29:44.679Z",
+      "updatedAt": "2026-12-08T02:29:50.743Z",
       "commentId": 7502815850,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-350-a26a492ae8a8-5d6666d207e1",
