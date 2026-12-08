@@ -1,6 +1,69 @@
 {
   "entries": [
     {
+      "id": "pr-302-4b1f91aac7e0-147fd48254db",
+      "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 302,
+      "head": "4b1f91aac7e0be517cc12d401200a72456638c44",
+      "wallet": "0x0f11C1038Bbab0b8161c67133b72AeB14021E409",
+      "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+      "protocolCommit": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Exact SLH-DSA hypertree bundle variance and worst case: pair-counting second moment and kernel-checked 128f/256f bounds (GoalBundleVariance)",
+      "status": "credited",
+      "points": "480",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1474",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1474",
+        "problem": "post-quantum-signatures",
+        "returned_points": "34",
+        "total_award_budgets": "69600",
+        "total_awarded": "68460",
+        "total_impact_points": "2411",
+        "total_initial_points": "66049",
+        "total_note_points": "15300",
+        "total_reserved_points": "1140",
+        "total_returned_points": "7309",
+        "transferable": false
+      },
+      "awardBudget": "600",
+      "initialPaid": "480",
+      "impactReserve": "120",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-302-4b1f91aac7e0-147fd48254db",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-259-b5ade994405b-4b37dc52b101",
+            "points": "40",
+            "reason": "The downstream proof substantively reuses the exact earlier artifact: card_avoid and U_eq_sum_indicator support cross-depth occupancy pair counting; sum_U supplies first-moment terms in the sum-of-squares calculation; telescope converts frontier costs into weighted occupancy counts for both variance and worst-case bounds; and sum_Fsize supplies the mean subtracted in the variance calculation. These uses go beyond importing definitions or appending a redundant mean statement. Nevertheless, the reused counting identities and cost accounting formalize known mathematics and are replaceable by direct derivations. They merit useful infrastructure impact, not discovery credit or a higher band."
+          }
+        ],
+        "reason": "Award one band for demonstrated mathematical infrastructure reuse. The downstream pair-counting second moment and attainable worst-case analysis add distinct mathematical content beyond the earlier mean accounting, so the evidence does not establish artificial splitting or duplication of the earlier result. The appended mean component alone earns no additional credit, and there is no demonstrated circular attribution. The allocation pays 40 points from the existing 120-point reserve; the remaining 80 points return to the downstream contributor. The existing 480-point upfront payout and fixed 600-point total budget remain unchanged, with no recursive propagation. The evidence does not justify spending additional bands."
+      },
+      "dependencies": [
+        "pr-259-b5ade994405b-4b37dc52b101"
+      ],
+      "report": "reports/pr-302-4b1f91aac7e0-147fd48254db.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47928328089",
+      "updatedAt": "2026-12-08T00:04:31.612Z",
+      "commentId": 7481465070,
+      "needsResume": true
+    },
+    {
       "id": "pr-267-15f1108d97d1-bbff993df4d1",
       "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
       "chainId": 61999,
@@ -304,69 +367,6 @@
       "updatedAt": "2026-12-07T23:43:30.390Z",
       "commentId": 7497221329,
       "needsResume": false
-    },
-    {
-      "id": "pr-302-4b1f91aac7e0-147fd48254db",
-      "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 302,
-      "head": "4b1f91aac7e0be517cc12d401200a72456638c44",
-      "wallet": "0x0f11C1038Bbab0b8161c67133b72AeB14021E409",
-      "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
-      "protocolCommit": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Exact SLH-DSA hypertree bundle variance and worst case: pair-counting second moment and kernel-checked 128f/256f bounds (GoalBundleVariance)",
-      "status": "credited",
-      "points": "480",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "1474",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "1474",
-        "problem": "post-quantum-signatures",
-        "returned_points": "34",
-        "total_award_budgets": "69600",
-        "total_awarded": "68460",
-        "total_impact_points": "2411",
-        "total_initial_points": "66049",
-        "total_note_points": "15300",
-        "total_reserved_points": "1140",
-        "total_returned_points": "7309",
-        "transferable": false
-      },
-      "awardBudget": "600",
-      "initialPaid": "480",
-      "impactReserve": "120",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-302-4b1f91aac7e0-147fd48254db",
-        "status": "provisional",
-        "budget": 120,
-        "band_points": 40,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 1,
-            "id": "pr-259-b5ade994405b-4b37dc52b101",
-            "points": "40",
-            "reason": "The downstream proof substantively reuses the exact earlier artifact: card_avoid and U_eq_sum_indicator support cross-depth occupancy pair counting; sum_U supplies first-moment terms in the sum-of-squares calculation; telescope converts frontier costs into weighted occupancy counts for both variance and worst-case bounds; and sum_Fsize supplies the mean subtracted in the variance calculation. These uses go beyond importing definitions or appending a redundant mean statement. Nevertheless, the reused counting identities and cost accounting formalize known mathematics and are replaceable by direct derivations. They merit useful infrastructure impact, not discovery credit or a higher band."
-          }
-        ],
-        "reason": "Award one band for demonstrated mathematical infrastructure reuse. The downstream pair-counting second moment and attainable worst-case analysis add distinct mathematical content beyond the earlier mean accounting, so the evidence does not establish artificial splitting or duplication of the earlier result. The appended mean component alone earns no additional credit, and there is no demonstrated circular attribution. The allocation pays 40 points from the existing 120-point reserve; the remaining 80 points return to the downstream contributor. The existing 480-point upfront payout and fixed 600-point total budget remain unchanged, with no recursive propagation. The evidence does not justify spending additional bands."
-      },
-      "dependencies": [
-        "pr-259-b5ade994405b-4b37dc52b101"
-      ],
-      "report": "reports/pr-302-4b1f91aac7e0-147fd48254db.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47926798099",
-      "updatedAt": "2026-12-07T23:24:54.040Z",
-      "commentId": 7481465070,
-      "needsResume": true
     },
     {
       "id": "pr-225-350504ad8266-4e83d96b5b12",
