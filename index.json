@@ -15,6 +15,23 @@
       "title": "Batch the 133 leanXMSS WOTS+C signing steps in three ordered calls",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1800",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1800",
+        "problem": "post-quantum-signatures",
+        "returned_points": "300",
+        "total_award_budgets": "78300",
+        "total_awarded": "77100",
+        "total_impact_points": "2444",
+        "total_initial_points": "74656",
+        "total_note_points": "17700",
+        "total_reserved_points": "1200",
+        "total_returned_points": "8476",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-339-0b87674b10f9-d3845c9830b8.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47928328089",
-      "updatedAt": "2026-12-08T00:03:46.558Z",
+      "updatedAt": "2026-12-08T00:03:52.590Z",
       "commentId": 7497350832,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-300-72c09feeb4e7-47f4f68e1c82",
