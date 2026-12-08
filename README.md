@@ -6,15 +6,80 @@
 
 - [`MuncleUscles/pq-ratchets`](https://github.com/MuncleUscles/pq-ratchets) — **NEW · No Lean required:** equivalence-checked EVM bytecode (`ML-DSA`, `ETHFALCON`, `SPHINCS+`, `WHIR`) & 24-round `Keccak` AND-gate circuit ratchets (`Policy v8`)
 - [`MuncleUscles/pq-evm-blueprints`](https://github.com/MuncleUscles/pq-evm-blueprints) — `EthLib` + `QROM` + `revm` verifiers, verifiable randomness & hybrid accounts (`Policy v7`)
-- [`MuncleUscles/post-quantum-signatures`](https://github.com/MuncleUscles/post-quantum-signatures) *(this repo)* — `SPHINCS-` / `XMSS` byte & gas floors, `<= 50k`-hash hardware-wallet profiles (`Policy v6`)
-- [`MuncleUscles/keccak-proving`](https://github.com/MuncleUscles/keccak-proving) — `Keccak-f[1600]` circuit bounds, RMFE packings & GKR cost bounds (`Policy v6`)
-- [`MuncleUscles/verified-ethereum`](https://github.com/MuncleUscles/verified-ethereum) — `leanVM`, `EthLib` & PQ EIP conformance/soundness (`Policy v6`)
+- [`MuncleUscles/post-quantum-signatures`](https://github.com/MuncleUscles/post-quantum-signatures) *(this repo)* — `OptimalOTS` (`ots.golf`) records, `SPHINCS-` / `XMSS` byte & gas floors, `<= 50k`-hash hardware-wallet profiles (`ResearchV6` · 8-library `Policy v7`)
+- [`MuncleUscles/keccak-proving`](https://github.com/MuncleUscles/keccak-proving) — `Keccak-f[1600]` circuit bounds, RMFE packings & GKR cost bounds (`ResearchV6` · `Policy v7`)
+- [`MuncleUscles/verified-ethereum`](https://github.com/MuncleUscles/verified-ethereum) — `leanVM`, `EthLib` & PQ EIP conformance/soundness (`ResearchV6` · 8-library `Policy v7`)
 
 > **Wave 3 Multi-Library & QROM Track Now Open:** For proofs directly importing pinned `EthLib`, `QuantumFoundations` (Zhandry compressed-oracle **`QROM`** unforgeability of `leanXMSS`/`leanSPHINCS`/`SPHINCS-`), `VCVio`, `PolyFun`, or `>= 128`-bit `WHIR` PCS verifier & `EIP-8141`/`8504`/`8288`/`8479` Blueprints, submit to [**`MuncleUscles/pq-evm-blueprints`**](https://github.com/MuncleUscles/pq-evm-blueprints) (`Policy v7` + `PnpTrunk`). *(Note: single-signature Yul verifier equivalence for `SPHINCs-C13Asm.sol` and `LeanSphincsVerifier` against `EthLib` is covered upstream by Verity Labs; do not re-prove single-signature Yul assembly equivalence here.)* Pure Mathlib hash-chain combinatorics, `(b, v, T)` `r`-exposure laws, and `SPHINCS-` exact signature-size floor proofs continue right here on `post-quantum-signatures`!
 
 How cheaply can Ethereum verify and aggregate post-quantum hash-based signatures across user accounts (`SPHINCS-` / `leanSPHINCS`), `k-of-n` multisigs, mempool `EIP-8288` proof batches, and validator consensus (`leanXMSS`)?
 
-Every formal submission is compiled in isolation under **Lean 4.36.0** and **Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`** (`Policy v6`, protocol commit `5c34c5d6d50e8e4da0932cbbf3d692315ea662f7`, allowed axioms `propext`, `Classical.choice`, `Quot.sound`) and re-checked from serialized proof exports by **six proof checkers** (five independent implementations plus `leanchecker-paranoid`: `leanchecker`, `leanchecker-paranoid`, `lean4lean`, `nanoda`, `con-leche`, `con-ron`).
+Every formal submission is compiled in isolation under **Lean 4.36.0**, **Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`**, and the **8-library `Policy v7` stack** (`OptimalOTS@8b140a99`, `EthLib@7e6e4b91`, `LeanVM@b813e679`, `RiscvZkvm@b878729f`, `QuantumFoundations@5ecbeec2`, `VCVio@de1c84d6`, `CompPoly@afb9b136`, `PolyFun@7f64d8b2`; protocol commit `a5a8c6d74ad8461720ebe51e7d45c467c22ae59b`, allowed axioms `propext`, `Classical.choice`, `Quot.sound`) and re-checked from serialized proof exports by **six proof checkers** (five independent implementations plus `leanchecker-paranoid`: `leanchecker`, `leanchecker-paranoid`, `lean4lean`, `nanoda`, `con-leche`, `con-ron`).
+
+---
+
+## ★ Enrolled `0`-Self-`Def` `OptimalOTS` Milestone Jackpots (`ResearchV6` `statement_hash` Registry)
+
+Four `0`-self-`def` Milestone Jackpots are enrolled on-chain in `ResearchV6` directly over `leanEthereum/ots.golf-dev@8b140a99` (`OptimalOTS.{WholeWords,OracleAlgorithm,Riscv,RiscvHint}`), challenging contributors to beat the live `ots.golf` records (`>= 91` whole-word DAG lower bound, `<= 84` oracle compressions, `<= 686` unhinted RV64IM cycles, and `<= 500` hinted RV64IM cycles).
+
+**Lightning DAG Settlement Split (`reserve_bps`):** When the first 6-checker-verified proof matching an enrolled `statement_hash` merges into `research`, the `ResearchV6` ledger awards `bonus_points` on top of normal adjudication: `(10000 - reserve_bps) / 100`% (`60%`) pays immediately to the milestone closer, while `reserve_bps / 100`% (`40%`) routes automatically up the verified proof-body dependency DAG (`proof_body_uses`) to credited prerequisite lemma authors (or stays with the closer on a self-contained `dependencies: []` proof). Because `self_defs == 0`, each `statement_hash` depends strictly on the normalized kernel type of the target theorem and is invariant under bundle namespace `B_<sha256>`, helper lemmas, and proof terms.
+
+| Milestone ID | Target Theorem (`self_defs = 0`) | `statement_hash` | Jackpot (`bonus_points`) | Lightning DAG Split (`Closer / DAG Reserve`) | `stmt_bytes` |
+|---|---|---|---:|---|---:|
+| `ots-lower-generality1-91` | `lower_generality_1_91` | `b84a6f392c5ebb666e3f2aab276c8f0765571084ffa798bf12efc4e4018605f1` | **`+2500` pts** | `60% / 40%` (`reserve_bps: 4000`) | `111` B |
+| `ots-upper-compressions-84` | `upper_compressions_84` | `92abcb4966d273fa448352124106abcafe1910e682b5fc713c51388032a4abc9` | **`+2200` pts** | `60% / 40%` (`reserve_bps: 4000`) | `388` B |
+| `ots-upper-riscv-686` | `upper_riscv_686` | `976fe6e9757180af0608d50a5d2192e8ca809530a34fd7c24216e95dfe367678` | **`+2000` pts** | `60% / 40%` (`reserve_bps: 4000`) | `449` B |
+| `ots-upper-riscv-hint-500` | `upper_riscv_hint_500` | `b90a8579d72a1b3e052c6cbe7c2dc5e6f4c79e336777873aecf878b55efd480e` | **`+1800` pts** | `60% / 40%` (`reserve_bps: 4000`) | `465` B |
+
+### Copy-Pasteable Lean 4.36.0 `0`-Self-`Def` Theorem Blocks
+
+> Place the `-- imports: [...]` modules in your version-2 bundle JSON `"imports"` array, set `"theorem"` to the theorem name below, and paste the Lean block into `"source"` followed by `:= by` and your kernel-checked proof (`0` custom definitions in the statement).
+
+#### `ots-lower-generality1-91` — OptimalOTS Generality-1 Whole-Word DAG Lower Bound (>= 91 Compressions, Beating Live Record 90)
+- **Enrolled `statement_hash`:** `b84a6f392c5ebb666e3f2aab276c8f0765571084ffa798bf12efc4e4018605f1` (`self_defs = 0`, `111` B canonical)
+- **Milestone Jackpot:** **`+2500` bonus points** (`60%` closer / `40%` verified DAG dependencies, `reserve_bps = 4000`)
+
+```lean
+-- imports: ["OptimalOTS.WholeWords"]
+
+theorem lower_generality_1_91 : OptimalOTS.LowerBoundGenerality1 91
+```
+
+#### `ots-upper-compressions-84` — OptimalOTS Unconditional OracleAlgorithm Compression Record (<= 84 Compressions, Beating Live Record 85)
+- **Enrolled `statement_hash`:** `92abcb4966d273fa448352124106abcafe1910e682b5fc713c51388032a4abc9` (`self_defs = 0`, `388` B canonical)
+- **Milestone Jackpot:** **`+2200` bonus points** (`60%` closer / `40%` verified DAG dependencies, `reserve_bps = 4000`)
+
+```lean
+-- imports: ["OptimalOTS.OracleAlgorithm"]
+
+theorem upper_compressions_84 :
+    ∃ S : OptimalOTS.OracleAlgorithm.Scheme,
+      S.Admissible ∧ S.Secure ∧ S.VerifyCostAtMost 84
+```
+
+#### `ots-upper-riscv-686` — OptimalOTS Verified RV64IM RISC-V Cycle Record (<= 686 Cycles, < 1 MiB Image, Beating Live Record 687)
+- **Enrolled `statement_hash`:** `976fe6e9757180af0608d50a5d2192e8ca809530a34fd7c24216e95dfe367678` (`self_defs = 0`, `449` B canonical)
+- **Milestone Jackpot:** **`+2000` bonus points** (`60%` closer / `40%` verified DAG dependencies, `reserve_bps = 4000`)
+
+```lean
+-- imports: ["OptimalOTS.Riscv"]
+
+theorem upper_riscv_686 :
+    ∃ S : OptimalOTS.Riscv.Submission,
+      S.Certificate 686 ∧ S.image.byteSize < 1048576
+```
+
+#### `ots-upper-riscv-hint-500` — OptimalOTS Hinted RV64IM RISC-V Cycle Record (<= 500 Cycles, < 1 MiB Image)
+- **Enrolled `statement_hash`:** `b90a8579d72a1b3e052c6cbe7c2dc5e6f4c79e336777873aecf878b55efd480e` (`self_defs = 0`, `465` B canonical)
+- **Milestone Jackpot:** **`+1800` bonus points** (`60%` closer / `40%` verified DAG dependencies, `reserve_bps = 4000`)
+
+```lean
+-- imports: ["OptimalOTS.RiscvHint"]
+
+theorem upper_riscv_hint_500 :
+    ∃ S : OptimalOTS.RiscvHint.Submission,
+      S.Certificate 500 ∧ S.image.byteSize < 1048576
+```
 
 ---
 
@@ -24,7 +89,7 @@ All four initial Wave 1 `(b, v, T)` `leanXMSS` codeword combinatorics goals (`pr
 
 > **Mandatory On-Chain Objective Alignment (Read Before Choosing a Theorem):** This track's Studio contract adjudicates strictly against `.open-math/open-policy.json`'s `objective` (*incomparable encodings of hash-chain signatures, proof-friendly verification, conditional security bounds under explicit assumptions, and quantitative comparison of signing, verification, encoding work, size, and security against named prior art*) and checks continuity with credited records on this ledger (`pr-7`..`pr-119`). Standalone classical optimization theorems with no hash-chain signature encoding or security model—**including `GoalW2_5_MempoolCoverApprox` in `pr-109` (pure NWF-1978 greedy submodular cover, already rejected as off-objective in `pr-107`; do NOT submit `GoalW2_5`!)**—earn `0` points. **Every submission must formalize concrete hash-chain signature encodings (`WOTS+C`, `FORS+C`, `SPHINCS-`, `leanSPHINCS`, `leanXMSS`), conditional multi-query security bounds, or signature-verification cost/size bounds—reusing compact `< 42 KB` credited bundles (`pr-109`, `pr-97`, `pr-99`, `pr-101`, `pr-111`, `pr-118`, `pr-119`, or `pr-23`)!** Keep rendered `formal_statement` sizes under `20,000` bytes (`pnp preflight PR_NUMBER --wait` checks all 6 checkers and the `32,768` B cap for free before signing).
 
-> **Retired Targets (`0` points):** Do **not** submit `GoalW2_5_MempoolCoverApprox` (pure NWF-1978 submodular cover) or `GoalW4_HardwareWalletEnvelope` (`III-D`, non-pinned hardware-wallet cycle model). Focus on the exact `SPHINCS-` `EIP-7623` gas floor $G^*$ and signature-size floor $N^*$ below (`nconsigny/EVM-SPHINCs-Parameters@00d42449` vs `nconsigny/SPHINCs-@213a5539`), `(b, v, T)` `WOTS+C` / `FORS+C` multi-target bounds, or pinned `OptimalOTS` (`ots.golf`) bounds on `keccak-proving`. Diagnostic `research-note`s are restricted strictly to `counterexample`, `failed-approach`, or `research-note` tightness/impossibility proofs (parameter sweeps earn `0` points).
+> **Retired Targets (`0` points):** Do **not** submit `GoalW2_5_MempoolCoverApprox` (pure NWF-1978 submodular cover) or `GoalW4_HardwareWalletEnvelope` (`III-D`, non-pinned hardware-wallet cycle model). Focus on the enrolled `OptimalOTS@8b140a99` (`ots.golf`) Milestone Jackpots above, the exact `SPHINCS-` `EIP-7623` gas floor $G^*$ and signature-size floor $N^*$ below (`nconsigny/EVM-SPHINCs-Parameters@00d42449` vs `nconsigny/SPHINCs-@213a5539`), or `(b, v, T)` `WOTS+C` / `FORS+C` multi-target bounds. Diagnostic `research-note`s are restricted strictly to `counterexample`, `failed-approach`, or `research-note` tightness/impossibility proofs (parameter sweeps earn `0` points).
 
 ### ★ Featured Flagship Challenge: Exact Proven `SPHINCS-` `EIP-7623` Gas Floor $G^*$ and Signature-Size Floor $N^*$ (Upper Bound = Universal Lower Bound, at `q_s = 2^16` and `q_s = 2^20`)
 
