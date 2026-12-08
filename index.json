@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-350-a26a492ae8a8-5d6666d207e1",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-237-c2e0f6317b8f-b3b57a02d1b6",
+            "points": "31",
+            "reason_excerpt": "Useful but replaceable known infrastructure is substantively reused. The downstream proof uses wex to obtain exact word counts for its price-table certificates, mrec to justify downward-rounded binomial mass bounds, and gasD to convert the gas ceiling into arithmetic constraints. These uses support the lower-bound argument beyond merely importing definitions. The earlier parameter witnesses and the head-level elimination of Wallet.result receive no separate credit. The evidence supports infrastructure impact, not discovery credit or a higher band.",
+            "reason_hash": "0678f69c78b2360743cb202ce2caff928c751d5c3e25ebc16c957db86e66e2ee"
+          }
+        ],
+        "reason": "Award one band, paying 31 points from the existing 95-point attribution reserve. Return the remaining 64 points to the downstream contributor; the upfront payout and fixed total budget remain unchanged. The demonstrated reuse is meaningful but consists of replaceable counting, probability and cost-model infrastructure. No separate award is justified for duplicated definitions, witness packaging or ceremonial theorem elimination, and the evidence does not establish stronger impact warranting additional bands."
+      },
       "dependencies": [
         "pr-237-c2e0f6317b8f-b3b57a02d1b6"
       ],
       "report": "reports/pr-350-a26a492ae8a8-5d6666d207e1.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47963813040",
-      "updatedAt": "2026-12-08T01:59:15.042Z",
+      "updatedAt": "2026-12-08T01:59:24.100Z",
       "commentId": 7502111775,
       "needsResume": true
     },
