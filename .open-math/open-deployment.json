@@ -1,5 +1,5 @@
 {
-  "protocolVersion": 5,
+  "protocolVersion": 6,
   "problem": "post-quantum-signatures",
   "repository": "MuncleUscles/post-quantum-signatures",
   "branch": "research",
@@ -7,15 +7,22 @@
   "origin": "https://muncleuscles.github.io",
   "verifier": "0x959fE608811EF31CFE38ebBCfC5B475F6931cd7f",
   "executor": "0xD68e86e19fBe219E86018dE08b6a45DDcCE4D8e8",
+  "upgrader": "0xCf2497c49C2eb7702515757ED0B7aff97aCdcF51",
   "windowSeconds": 300,
   "minimumGitHubAccountAgeDays": 30,
   "appId": 15368,
   "verifierAppId": 15368,
-  "policyHash": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
-  "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
-  "codeHash": "8b4143a0e66981c681894ad6c13883f4512d36165de66f18da27e762a3b4a9dd",
-  "protocolCommit": "7957c63a0d4ee6e88755c153c8b19348236ccf14",
-  "deploymentTx": "0x711f10796b6e273eb7f7ea861000d30400fa6118aa9ec3ad17ca92dae4f18200",
-  "deployedAt": "2026-11-27T14:22:01.477668+00:00",
-  "legacyLedgers": []
+  "policyHash": "102e7431f6f09e66eb2c46a04a61d8e3bf7fbb23424502435385202b0ef6046f",
+  "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+  "codeHash": "cbe62c2cf21bc90c65d0e4ded2d6e44cc71bc47319e7bf1196a088a9cbf22397",
+  "protocolCommit": "a5a8c6d74ad8461720ebe51e7d45c467c22ae59b",
+  "deploymentTx": "0xe62fb9d8bbc118ecd27cf3b6e0ccc7474ccdf88d96347a5d10f5d0535d4c6fe4",
+  "legacyLedgers": [],
+  "pagedPredecessor": {
+    "chain_id": 61999,
+    "address": "0xEC885d69e74De9509938aAa732d1675161299E58",
+    "count": 210,
+    "pages": 14,
+    "root": "768e9b76feea53d5519b6b648ebff84ca8cdef3d482b0cb9d5d721ffd88565b6"
+  }
 }
